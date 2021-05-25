@@ -1,6 +1,6 @@
 # Engineering Exploration
 ## Team-08
-### Student Information
+### Team Details
 
 |Sl.No| Student Name| Roll.no | USN |
 |-----|-------------|---------|-----|
