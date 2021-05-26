@@ -35,7 +35,7 @@ plates, easily portable and user-friendly.
 |5|12ml media is to be poured in each dish|
 
 **_Problem definition version 1.2_**:Design an automatic petri-plate filling machine able to fill accurately and hygienically the media in the
-plates, easily portable and user-friendly. Machine must be weigh less, it should be able to fill 20 petri-plates of50mm and 100mm in diameter each with 12ml of media and budget to build it should not cross Rs.10,000.
+plates, easily portable and user-friendly. Machine must be weigh less, it should be able to fill 20 petri-plates of 50mm and 100mm in diameter each with 12ml of media in a minute and budget to build it should not cross Rs.10,000.
 
 **1.3 Functions identification**
 | | Functions|
@@ -47,4 +47,4 @@ plates, easily portable and user-friendly. Machine must be weigh less, it should
 
 **_Revised Problem Definition 1.3:_**
 **Design an automatic petri-plate filling machine able to fill accurately and hygienically the media in the plates, easily portable and user-friendly. Machine must be weigh less, it should be able to fill 20 petri-plates of 50mm and 100mm in diameter each with 12ml of**
-**media and budget to build it should not cross Rs.10,000. Machine should be efficient, work for 4 hours continuously and have a battery backup. After completing one batch of petri-plates and if the media gets over the machine should alert the customer.**
+**media in a minute and budget to build it should not cross Rs.10,000. Machine should be efficient, work for 4 hours continuously and have a battery backup. After completing one batch of petri-plates and if the media gets over the machine should alert the customer.**
