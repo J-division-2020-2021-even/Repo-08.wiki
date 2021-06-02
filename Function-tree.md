@@ -1,4 +1,4 @@
-# Automated Petri-Plate filling machine
+# Automatic Petri-Plate loading machine
 |S.No|Functions|Subfunctions|
 |----|---------|------------|
 |1.|Indication after one batch of plates is filled|Indicates when done|
