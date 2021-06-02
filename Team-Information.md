@@ -5,6 +5,6 @@
 |Sl.No| Student Name| Roll.no | USN |
 |-----|-------------|---------|-----|
 |1|Gagandeep R Lamani|1013 |01fe20bcs123|
-|2|Aditi Prerna|1021|01fe2bcs202|
+|2|Aditi Prerna|1021|01fe20bcs202|
 |3|Ananya H Huded|1061|01fe20bee031|
 |4|Mohammad Dawoodkhan|1070|01fe20bee106|
