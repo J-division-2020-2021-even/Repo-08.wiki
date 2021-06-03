@@ -6,5 +6,6 @@
 |4.|Take Plate|Robotic arm|vertical pipe|centrifuges| |
 |5.|Sense Plate|Infrared sensors|Proximity sensors|Photoelectric sensors| |
 |6.|Sense Media|Proximity sensors|Photoelectric sensors|Infrared sensors| |
-|7.|Move Plate|Conveyer belt|Rotatory system|Slider| |
-|8.|Storing and using energy|Invertor|Stand by UPS|UPS|APC|
+|7.|Pouring the media|Vertical pipe|Cylindrical pipe with nozzle| | |
+|8.|Move Plate|Conveyer belt|Rotatory system|Slider| |
+|9.|Storing and using energy|Invertor|Stand by UPS|UPS|APC|
