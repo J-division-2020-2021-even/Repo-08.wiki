@@ -1,4 +1,9 @@
 # Automatic Petri-Plate loading machine
+## List of Functions
+1. Indication after one batch of plates is filled
+1. Indication when media gets over
+1. Fill with required amount of media 
+1. Work on battery backup
 ## Function Tree
 |S.No|Functions|Subfunctions|
 |----|---------|------------|
