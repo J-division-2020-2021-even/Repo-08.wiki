@@ -31,3 +31,8 @@
 |8.|Move Plate|Conveyer belt|Rotatory system|Slider| |
 |9.|Storing and using energy|Inverter|Stand by UPS|UPS|APC|
 ## Generated Concepts
+Following are the concepts made according to morphological chart:
+![](https://user-images.githubusercontent.com/83584370/122071387-54a99600-ce14-11eb-9339-da198921697a.jpeg)
+![](https://user-images.githubusercontent.com/83584370/122071896-bf5ad180-ce14-11eb-8d50-4b34581c1f46.jpg)
+![](https://user-images.githubusercontent.com/83584370/122072381-237d9580-ce15-11eb-8660-1c0f6674d79d.jpg)
+![](https://user-images.githubusercontent.com/83584370/122072557-5031ad00-ce15-11eb-951b-4fb35fa0ec11.jpg)
