@@ -46,3 +46,4 @@
 According to the pugh chart and the justification, it is clear that Design 3 is best suited in accordance with client's choice.
 ![](https://user-images.githubusercontent.com/83584370/122072381-237d9580-ce15-11eb-8660-1c0f6674d79d.jpg)
 ## Product Architecture  
+### Function Clustering
