@@ -33,10 +33,14 @@
 ## Generated Concepts
 Following are the concepts made according to morphological chart:
 * Design 1
+
 ![](https://user-images.githubusercontent.com/83584370/122071387-54a99600-ce14-11eb-9339-da198921697a.jpeg)
 * Design 2
+
 ![](https://user-images.githubusercontent.com/83584370/122071896-bf5ad180-ce14-11eb-8d50-4b34581c1f46.jpg)
 * Design 3
+
 ![](https://user-images.githubusercontent.com/83584370/122072381-237d9580-ce15-11eb-8660-1c0f6674d79d.jpg)
 * Design 4
+
 ![](https://user-images.githubusercontent.com/83584370/122072557-5031ad00-ce15-11eb-951b-4fb35fa0ec11.jpg)
