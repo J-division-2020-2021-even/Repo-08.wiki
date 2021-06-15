@@ -6,4 +6,4 @@
 |2.|User friendly| |
 |3.|Automatic| |
 |4.|Portability| |
-(Scale taken 1-4; 1 being lowest and 4 being highest)
+**(Scale taken: 1-4; 1 being lowest and 4 being highest)**
